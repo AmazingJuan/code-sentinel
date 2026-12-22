@@ -565,7 +565,7 @@ code-sentinel/
 | Payload validation | Global `ValidationPipe` with a whitelist; unknown fields are rejected |
 | Reports | AES-256-GCM with a password-derived key (RF-033, RF-034) |
 
-Found a vulnerability in Code Sentinel itself? Please contact the maintainers privately instead of opening a public issue.
+Found a vulnerability in Code Sentinel itself? Report it privately as described in [SECURITY.md](SECURITY.md) instead of opening a public issue.
 
 ## Adding a new scanner
 
@@ -618,6 +618,8 @@ Normalization, syncing and the dashboard work for the new tool without further c
 | [Backend rules](docs/coding/backend-rules.md) · [Frontend rules](docs/coding/frontend-rules.md) | Coding standards |
 
 ## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). In short:
 
 1. Branch from an up-to-date `main`: `feat/<rf-xxx>-<topic>`, `fix/<topic>`, `docs/<topic>` or `chore/<topic>`.
 2. Follow the coding rules in [`docs/coding/`](docs/coding) and keep functions fully typed.
